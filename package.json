@@ -38,5 +38,13 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zaynelovecraft/yt-skill-mcp.git"
+  },
+  "homepage": "https://www.zaynelovecraft.com/work/yt-skill-mcp",
+  "bugs": {
+    "url": "https://github.com/zaynelovecraft/yt-skill-mcp/issues"
   }
 }
